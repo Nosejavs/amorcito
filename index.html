@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Léeme pofis</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="rubi.css">
+  <style>
+    .fondo {
+      background-size: cover !important;
+      background-position: center;
+      background-repeat: no-repeat;
+      transition: opacity 0.6s ease;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Porfis, léelo amorcito 💜</h1>
+    <p>Para mi niña dormilona</p>
+  </header>
+
+  <div class="fondo"></div>
+
+  <div id="loading">
+    <div class="loading-spinner"></div>
+    <p>Cargando...</p>
+  </div>
+
+  <main id="frase-container">
+    <div class="frase-card" id="frase-card">
+      <p class="frase-text" id="frase-texto"></p>
+      <p class="frase-author">J.V</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; JR</p>
+  </footer>
+
+  <audio id="audio" loop>
+    <source src="https://media.vocaroo.com/mp3/1fGT72FK1kFH" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+  </audio>
+
+  <button id="btn-musica">🎵 Reproducir música</button>
+
+  <script src="rubi.scrips.js"></script>
+</body>
+</html>
+
